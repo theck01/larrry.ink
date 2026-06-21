@@ -79,13 +79,15 @@ function getSpreadIndex() {
 
 function writeSpreadIndex(index) {
   const next = clamp(index, 0, LAST_SPREAD);
+  const nextHash = `#spread=${next}`;
 
-  if (location.hash === `#spread=${next}`) {
+  if (location.hash === nextHash) {
     render();
     return;
   }
 
-  location.hash = `spread=${next}`;
+  history.replaceState(null, "", nextHash);
+  render();
 }
 
 function setSpreadIndex(index) {
@@ -255,8 +257,7 @@ window.addEventListener("resize", updateFrameSize);
 
 window.addEventListener("load", () => {
   if (!location.hash) {
-    location.replace("#spread=0");
-    return;
+    history.replaceState(null, "", "#spread=0");
   }
 
   render();

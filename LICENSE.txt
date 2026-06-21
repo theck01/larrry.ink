@@ -1,0 +1,21 @@
+Jeffrey Release
+
+This website and its contents are dedicated to the public domain under
+CC0 1.0 Universal.
+
+This includes the images, HTML, CSS, JavaScript, favicon, and other files
+included with the website.
+
+You may copy, share, modify, redistribute, and use this work for any purpose,
+including commercial purposes, without permission and without attribution.
+
+Attribution is appreciated but not required.
+
+Suggested attribution:
+
+"Jeffrey" by larrry
+https://larrry.ink/jeffrey
+
+This release does not grant ownership of the larrry.ink domain name, nor does
+it imply endorsement by larrry of any reuse, modification, publication, or
+derivative work.

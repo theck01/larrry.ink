@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <!--
+  These drawings were originally presented in a physical book, an were made entirely by a human.
+
+  The website that presents them now was made by ChatGPT (OpenAI).
+
+  Release: see ../LICENSE.txt.
+
+  Apologies for the lack of img alt text, the drawings are intentionally presented without an explanation, which unfortunately seems at odds with a11y.
+  -->
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+    <title>Jeffrey</title>
+    <link rel="license" href="../LICENSE.txt">
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="reader.js"></script>
+  </head>
+  <body>
+    <main id="reader">
+      <div id="book">
+        <div id="spread-frame">
+          <img id="spread" alt="" draggable="false">
+        </div>
+        <nav id="controls">
+          <button id="prev" class="nav-button" type="button"><span class="nav-glyph">‹</span></button>
+          <div id="dots"></div>
+          <button id="next" class="nav-button" type="button"><span class="nav-glyph">›</span></button>
+        </nav>
+      </div>
+    </main>
+  </body>
+</html>

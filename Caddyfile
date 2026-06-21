@@ -1,0 +1,5 @@
+larrry.ink {
+  root * /home/larrry/workspace/larrry
+  redir /jeffrey /jeffrey/ 308
+  file_server
+}
